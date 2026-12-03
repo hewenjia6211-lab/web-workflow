@@ -1,0 +1,501 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap");
+
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Modern Negra";
+    src: url("/web-workflow/velvet-pour/fonts/Modern Negra Demo.ttf") format("truetype");
+}
+
+@theme {
+    --color-yellow: #e7d393;
+    --color-white-100: #efefef;
+    --font-sans: "Mona Sans", sans-serif;
+    --font-modern-negra: "Modern Negra", sans-serif;
+    --font-serif: "DM Serif Text", serif;
+}
+
+html,
+body {
+    width: 100%;
+    background-color: black;
+    color: white;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+@utility flex-center {
+    @apply flex justify-center items-center;
+}
+
+@utility col-center {
+    @apply flex flex-col justify-center items-center;
+}
+
+@utility abs-center {
+    @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2;
+}
+
+@utility text-gradient {
+    background: linear-gradient(to bottom, #ffffff, #898989);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+@utility radial-gradient {
+    background: radial-gradient(
+            circle at center,
+            #434343 0%,
+            #000 50%,
+            transparent 100%
+    );
+}
+
+@utility masked-img {
+    mask-image: url("/web-workflow/velvet-pour/images/mask-img.png");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: 50%;
+}
+
+@layer components {
+    main {
+        @apply w-full overflow-x-hidden;
+    }
+
+    nav {
+        @apply fixed z-50 w-full;
+
+        div {
+            @apply flex md:flex-row flex-col md:justify-between items-center gap-5 py-5 lg:px-0 px-5 container mx-auto;
+        }
+
+        p {
+            @apply font-modern-negra text-3xl -mb-2;
+        }
+
+        a {
+            @apply cursor-pointer text-nowrap md:text-base text-sm;
+        }
+
+        ul {
+            @apply flex-center lg:gap-12 gap-7;
+        }
+    }
+
+    .noisy {
+        @apply absolute inset-0 size-full bg-[url("/web-workflow/velvet-pour/images/noise.png")];
+    }
+
+    #hero {
+        @apply relative z-10 min-h-dvh w-full border border-transparent;
+
+        h1 {
+            @apply md:mt-32 mt-40 text-8xl md:text-[20vw] leading-none text-center font-modern-negra;
+        }
+
+        .left-leaf {
+            @apply absolute left-0 md:top-20 xl:top-36 2xl:top-52 md:bottom-auto -bottom-20 md:w-fit w-1/3;
+        }
+
+        .right-leaf {
+            @apply absolute right-0 md:bottom-0 xl:top-0 2xl:top-12 top-1/2 md:w-fit w-24;
+        }
+
+        .body {
+            @apply container mx-auto absolute left-1/2 -translate-x-1/2 lg:bottom-20 top-auto md:top-[30vh] flex justify-between items-end px-5;
+
+            .content {
+                @apply flex lg:flex-row flex-col w-full gap-10 justify-between items-center lg:items-end mx-auto;
+
+                p:nth-of-type(2) {
+                    @apply font-modern-negra text-6xl text-yellow max-w-xl;
+                }
+
+                p:last-of-type {
+                    @apply 2xl:text-start text-center;
+                }
+
+                .view-cocktails {
+                    @apply space-y-5 text-lg lg:max-w-2xs md:max-w-xs w-full;
+
+                    p {
+                        @apply text-left;
+                    }
+
+                    a {
+                        @apply font-semibold opacity-80 2xl:text-start text-center hover:text-yellow;
+                    }
+                }
+            }
+        }
+    }
+
+    video {
+        @apply w-full md:h-[80%] h-1/2 absolute bottom-0 left-0 md:object-contain object-bottom object-cover;
+    }
+
+    #cocktails {
+        @apply relative min-h-dvh w-full overflow-hidden;
+
+        #c-left-leaf {
+            @apply absolute left-0 md:bottom-0 md:top-auto -top-20 md:w-fit w-1/3;
+        }
+
+        #c-right-leaf {
+            @apply absolute right-0 md:bottom-0 md:top-auto -top-20 md:w-fit w-1/3;
+        }
+
+        .list {
+            @apply container mx-auto relative z-10 flex md:flex-row flex-col justify-between items-start gap-20 pt-40 2xl:px-0 px-5;
+
+            .popular {
+                @apply space-y-8 w-full md:w-fit;
+            }
+
+            .loved {
+                @apply space-y-8 w-full md:w-fit pb-20 md:pb-0;
+            }
+
+            h2 {
+                @apply text-xl font-medium;
+            }
+
+            ul {
+                @apply space-y-8;
+
+                li {
+                    @apply flex justify-between items-start;
+
+                    h3 {
+                        @apply font-modern-negra 2xl:text-3xl text-xl text-yellow;
+                    }
+
+                    p {
+                        @apply text-sm;
+                    }
+
+                    span {
+                        @apply text-xl font-medium;
+                    }
+                }
+            }
+        }
+    }
+
+    #about {
+        @apply min-h-screen py-28 2xl:px-0 px-5 container mx-auto;
+
+        .content {
+            @apply grid grid-cols-1 lg:grid-cols-12 gap-5;
+
+            h2 {
+                @apply text-5xl md:text-6xl font-modern-negra max-w-lg;
+            }
+
+            .sub-content {
+                @apply md:col-span-4 space-y-5 flex flex-col justify-between;
+
+                p {
+                    @apply text-lg;
+                }
+
+                div {
+                    @apply flex flex-col justify-between md:gap-2 gap-5;
+
+                    span {
+                        @apply text-yellow font-bold text-5xl;
+                    }
+                }
+            }
+        }
+
+        .badge {
+            @apply inline-block rounded-full bg-white text-black px-4 py-2 text-sm font-medium mb-8;
+        }
+
+        .top-grid {
+            @apply grid grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0 px-5;
+
+            > div {
+                @apply rounded-3xl overflow-hidden h-72 relative;
+            }
+
+            img {
+                @apply object-cover w-full h-full;
+            }
+        }
+
+        .bottom-grid {
+            @apply grid grid-cols-1 md:grid-cols-12 gap-5 md:px-0 px-5;
+
+            > div {
+                @apply rounded-3xl overflow-hidden h-72 relative;
+            }
+
+            img {
+                @apply object-cover w-full h-full;
+            }
+        }
+    }
+
+    #art {
+        @apply flex-center flex-col min-h-dvh p-5 mt-20 relative radial-gradient;
+
+        h2 {
+            @apply relative md:text-[20vw] text-8xl text-nowrap leading-none font-modern-negra text-center text-[#505050] mb-8;
+        }
+
+        .content {
+            @apply flex md:flex-row flex-col justify-between md:mb-16 md:mt-0 mt-40 gap-10;
+        }
+
+        .cocktail-img {
+            @apply md:w-[60vw] w-full h-[50vh] md:h-[70vh] rounded-4xl overflow-hidden absolute top-0 md:top-1/2 md:-translate-y-1/2 left-1/2 -translate-x-1/2;
+        }
+
+        .masked-container {
+            h2 {
+                @apply text-4xl md:text-5xl font-modern-negra text-center mb-10 text-white mt-32;
+            }
+
+            div {
+                @apply opacity-0 md:px-0 px-5 space-y-5 absolute md:bottom-5 bottom-52 left-1/2 -translate-x-1/2;
+
+                h3 {
+                    @apply md:text-5xl text-2xl text-center font-serif md:w-full w-80 text-white;
+                }
+
+                p {
+                    @apply text-lg text-center;
+                }
+            }
+        }
+    }
+
+    #menu {
+        @apply relative w-full md:mt-40 mt-0 2xl:px-0 px-5 py-20 radial-gradient;
+
+        #m-left-leaf {
+            @apply object-contain absolute -bottom-20 left-0 md:w-fit w-1/3;
+        }
+
+        #m-right-leaf {
+            @apply object-contain absolute -top-40 right-0 md:w-fit w-1/4;
+        }
+
+        .cocktail-tabs {
+            @apply grid md:grid-cols-4 grid-cols-2 md:gap-20 gap-10 sm:mb-32 mb-20 relative z-10 md:max-w-6xl md:mx-auto;
+
+            button {
+                @apply md:text-3xl text-xl pb-2 cursor-pointer hover:text-yellow hover:border-yellow border-b-1 transition-colors font-modern-negra;
+            }
+        }
+
+        .content {
+            @apply flex flex-col justify-between items-center container mx-auto relative;
+
+            .arrows {
+                @apply flex items-center justify-between w-full absolute;
+
+                button {
+                    @apply text-white hover:text-yellow cursor-pointer transition-colors max-w-36;
+
+                    span {
+                        @apply text-3xl font-modern-negra leading-none hidden md:block;
+                    }
+                }
+            }
+        }
+
+        .cocktail {
+            @apply flex-center mt-10;
+
+            img {
+                @apply object-contain h-[60vh];
+            }
+        }
+
+        .recipe {
+            @apply flex max-md:flex-col gap-10 md:items-center justify-between w-full lg:absolute bottom-0;
+
+            .info {
+                @apply space-y-4 lg:translate-y-20;
+
+                #title {
+                    @apply font-modern-negra md:text-6xl text-3xl text-yellow max-w-40;
+                }
+            }
+
+            .details {
+                @apply space-y-5 md:max-w-md text-left;
+
+                h2 {
+                    @apply md:text-5xl text-3xl font-serif;
+                }
+
+                p {
+                    @apply md:text-lg pe-5;
+                }
+            }
+        }
+    }
+
+    #contact {
+        @apply relative md:mt-20 mt-0 px-4 text-center w-full overflow-hidden radial-gradient;
+
+        #f-left-leaf {
+            @apply absolute bottom-0 left-0 pointer-events-none lg:w-fit w-1/3;
+        }
+
+        #f-right-leaf {
+            @apply absolute top-0 right-0 pointer-events-none hidden lg:block;
+        }
+
+        .content {
+            @apply container mx-auto lg:py-14 2xl:py-32 py-16 flex flex-col justify-between gap-10 min-h-dvh;
+
+            h2 {
+                @apply lg:text-6xl 2xl:text-8xl text-5xl font-modern-negra md:translate-y-0 translate-y-5;
+            }
+
+            h3 {
+                @apply uppercase xl:text-base 2xl:text-lg text-base mb-2;
+            }
+
+            p {
+                @apply lg:text-2xl 2xl:text-3xl text-sm;
+            }
+        }
+
+        .drink-img {
+            @apply absolute bottom-0 right-0 lg:w-96 w-1/3 pointer-events-none;
+        }
+    }
+}
+/* Localized typography and booking UI; original grids, masks and breakpoints remain. */
+:root { --velvet-gold:#c9b17e; --velvet-paper:#efece4; }
+body { font-family:"Mona Sans","Noto Sans SC","PingFang SC",sans-serif; }
+html { scroll-padding-top:110px; }
+button, a { -webkit-tap-highlight-color:transparent; }
+button { cursor:pointer; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline:1px solid var(--velvet-gold); outline-offset:5px; }
+.site-nav > div { max-width:1440px; padding-inline:40px; }
+.site-nav p { margin:0; font-size:29px; letter-spacing:.035em; line-height:1.1; }
+.site-nav p span { display:block; font:500 10px/1.8 "Noto Serif SC",serif; letter-spacing:.4em; color:#d6d0be; margin-top:4px; }
+.site-nav img { width:27px; height:27px; object-fit:contain; }
+.site-nav ul { gap:36px; }
+.site-nav ul a { font-size:12px; letter-spacing:.1em; color:#e8e4dc; }
+.site-nav a:hover { color:var(--velvet-gold); }
+.reserve-nav { display:flex; align-items:center; gap:20px; font-size:12px; letter-spacing:.08em; color:var(--velvet-paper); border:1px solid #c9b17e70; border-radius:2px; padding:11px 17px; transition:background .2s; }
+.reserve-nav:hover { background:#c9b17e20; }
+.hero-scene { position:relative; min-height:100dvh; }
+#hero h1 { font-family:"Noto Serif SC","Songti SC",serif; font-weight:700; font-size:clamp(5.2rem,15vw,16rem); letter-spacing:.045em; line-height:1.2; white-space:nowrap; margin-top:136px; }
+#hero .body { bottom:72px; top:auto; }
+#hero .body .content p:nth-of-type(2) { font-family:"Noto Serif SC",serif; font-size:clamp(2.2rem,4vw,3.7rem); line-height:1.4; color:var(--velvet-gold); }
+#hero .body .content .space-y-5 > p:first-child { font-size:10px; letter-spacing:.16em; color:#d5d0c5; }
+#hero .view-cocktails { max-width:300px; font-size:13px; line-height:1.95; }
+#hero .view-cocktails a { display:inline-block; padding-bottom:6px; border-bottom:1px solid #c9b17e70; font-size:12px; letter-spacing:.12em; }
+.hero-scene .video { pointer-events:none; }
+#cocktails .list { gap:8%; }
+#cocktails .list .popular, #cocktails .list .loved { width:42%; }
+#cocktails .list h2 { font-size:12px; letter-spacing:.14em; color:#a4a093; }
+#cocktails .list ul li { gap:24px; }
+#cocktails .list ul li h3 { font-family:"Noto Serif SC",serif; font-size:25px; font-weight:500; color:#e6dfce; line-height:1.5; }
+#cocktails h3 small { display:block; font:11px/1.6 "Mona Sans",sans-serif; letter-spacing:.04em; color:#a6a398; margin:3px 0 8px; }
+#cocktails .list ul li p { font-size:11px; line-height:1.9; color:#96948e; max-width:285px; }
+.menu-price { font-family:"Mona Sans",monospace; font-variant-numeric:tabular-nums; font-size:20px; white-space:nowrap; color:var(--velvet-gold); }
+#about .content h2 { font-family:"Noto Serif SC",serif; font-size:clamp(2.5rem,5vw,5rem); font-weight:500; letter-spacing:-.035em; line-height:1.35; }
+#about .badge { border:1px solid #fff3; background:transparent; color:#c0b9a9; font-size:10px; padding:8px 13px; letter-spacing:.08em; }
+#about .content .sub-content p { font-size:14px; line-height:2; color:#a9a59b; }
+#about .content .sub-content .font-bold { font-family:"Noto Serif SC",serif; font-size:20px; color:#e8e2d4; }
+#about .content .sub-content span { color:var(--velvet-gold); font-size:36px; margin-right:6px; font-weight:500; }
+#about .content .sub-content .text-sm { font-size:11px; letter-spacing:.12em; }
+#art > .container > h2 { font-family:"Noto Serif SC",serif; font-weight:500; font-size:clamp(5rem,16vw,15rem); letter-spacing:.04em; }
+#art .content ul p { font-size:12px; color:#bebbb2; line-height:1.8; }
+#art .content ul img { width:12px; height:12px; }
+#art .masked-container > h2 { font-family:"Noto Serif SC",serif; font-size:clamp(2rem,4vw,3.7rem); font-weight:500; }
+#masked-content { width:min(640px,90%); }
+#masked-content h3 { font-family:"Noto Serif SC",serif; font-size:clamp(1.5rem,3vw,3rem); line-height:1.5; }
+#masked-content p { font-size:13px; color:#bbb7ae; line-height:1.9; }
+#menu .cocktail-tabs { gap:36px; padding:0; }
+#menu .cocktail-tabs button { font-family:"Noto Serif SC",serif; font-size:22px; line-height:1.6; padding-bottom:13px; }
+.cocktail-tabs small { display:block; font:10px/1.8 "Mona Sans",sans-serif; letter-spacing:.08em; opacity:.65; }
+#menu .content .arrows button span { font-family:"Noto Serif SC",serif; font-size:24px; line-height:1.6; }
+#menu .recipe .info #title { font-family:"Noto Serif SC",serif; font-size:clamp(2.2rem,4vw,3.7rem); line-height:1.35; max-width:260px; color:var(--velvet-gold); }
+#menu .recipe .info > p:first-child { font-size:10px; letter-spacing:.16em; color:#aaa698; }
+#menu .recipe .details h2 { font-family:"Noto Serif SC",serif; font-size:clamp(2rem,3vw,3rem); line-height:1.4; }
+#menu .recipe .details p { font-size:13px; color:#b6b1a5; line-height:2; }
+#menu .recipe .details .ingredients { font-size:10px; letter-spacing:.06em; padding-top:16px; border-top:1px solid #fff2; color:#8d897d; }
+.flavor-note { font-size:11px; color:#a9a394; font-variant-numeric:tabular-nums; }
+#contact .content h2 { font-family:"Noto Serif SC",serif; font-size:clamp(2.9rem,6vw,5.5rem); font-weight:500; letter-spacing:.025em; }
+#contact .content h3 { font-family:"Noto Sans SC",sans-serif; font-size:11px; letter-spacing:.13em; color:#a29a86; }
+#contact .content p { font-size:16px; color:#dad6cd; line-height:1.8; }
+#contact .content .store-note { font-size:11px; color:#8a877f; }
+.reserve-cta { display:inline-block; padding:14px 28px; margin-top:22px; border:1px solid var(--velvet-gold); background:var(--velvet-gold); color:#14130f; font-size:12px; letter-spacing:.12em; }
+#contact .content .gap-5 { font-size:12px; color:#b7b0a0; }
+#contact .content .brand-footnote { font-size:9px; color:#706f69; line-height:1.8; margin-top:14px; }
+.reserve-dialog { inset:0; margin:auto; width:min(640px,calc(100% - 28px)); max-height:92dvh; border:1px solid #c9b17e50; border-radius:8px; padding:0; background:#13130ff7; color:#ede8dc; overflow-y:auto; overscroll-behavior:contain; box-shadow:0 30px 100px #0009; }
+.reserve-dialog::backdrop { background:#000b; backdrop-filter:blur(12px); }
+.reserve-panel { position:relative; padding:42px; }
+.reserve-close { position:absolute; top:12px; right:15px; font:28px/1 sans-serif; color:#9a9688; padding:5px; }
+.reserve-kicker { font:9px/1.6 "Mona Sans",sans-serif; letter-spacing:.12em; color:#9b8b68; margin-bottom:26px; padding-right:14px; }
+.reserve-panel h2 { font:500 clamp(1.7rem,5vw,2.4rem)/1.45 "Noto Serif SC",serif; letter-spacing:-.02em; }
+.reserve-intro { font-size:12px; color:#989489; line-height:1.8; margin:14px 0 28px; }
+.reserve-fields { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:24px; }
+.reserve-fields label { display:flex; flex-direction:column; gap:10px; font-size:11px; color:#bdb6a6; min-width:0; }
+.reserve-fields input, .reserve-fields select { width:100%; min-width:0; background:transparent; color:#eee9dd; border:0; border-bottom:1px solid #c9b17e40; padding:10px 0; border-radius:0; font-size:13px; color-scheme:dark; font-variant-numeric:tabular-nums; }
+.reserve-fields input::placeholder { color:#625f57; }
+.reserve-fields option { background:#1b1b16; color:#e8e2d5; }
+.reserve-disclosure { font-size:10px; line-height:1.8; color:#7d796e; margin:4px 0 22px; }
+.reserve-submit { width:100%; padding:15px; border:1px solid var(--velvet-gold); background:var(--velvet-gold); color:#17150f; font-size:12px; letter-spacing:.08em; transition:background .2s; }
+.reserve-submit:hover { background:#dac69c; }
+.night-ticket { position:relative; background:#eae3d2; color:#211e18; margin:24px 0; padding:26px; border:1px solid #e0d3b6; }
+.ticket-header { display:flex; justify-content:space-between; gap:10px; font:8px/1.6 monospace; letter-spacing:.12em; color:#71634b; border-bottom:1px solid #aa98744d; padding-bottom:16px; }
+.ticket-name { font:500 23px/1.6 "Noto Serif SC",serif; margin:20px 0 15px; overflow-wrap:anywhere; }
+.night-ticket dl div { display:flex; justify-content:space-between; gap:16px; font-size:12px; padding:8px 0; }
+.night-ticket dt { color:#7b715d; }
+.night-ticket dd { text-align:right; font-variant-numeric:tabular-nums; }
+.ticket-stub { position:relative; margin:20px -27px 0; padding:23px 27px 14px; border-top:1px dashed #aa9874; display:flex; flex-direction:column; gap:9px; }
+.ticket-stub::before, .ticket-stub::after { content:""; position:absolute; top:-9px; width:18px; height:18px; border-radius:50%; background:#14140f; }
+.ticket-stub::before { left:-9px; }.ticket-stub::after { right:-9px; }
+.ticket-stub span { font-size:10px; color:#7a6b50; letter-spacing:.1em; }.ticket-stub strong { font:22px/1.6 monospace; letter-spacing:.12em; font-variant-numeric:tabular-nums; }
+.ticket-disclosure { font-size:9px; color:#837860; line-height:1.8; margin-top:8px; }
+@media (max-width:1023px) { .site-nav > div { padding-inline:24px; }.site-nav ul { gap:20px; } }
+@media (max-width:767px) {
+ html { scroll-padding-top:136px; }
+ .site-nav > div { display:grid; grid-template-columns:1fr auto; gap:16px 10px; padding:17px 22px; }
+ .site-nav > div > a { grid-column:1; grid-row:1; }.site-nav p { font-size:22px; }.site-nav p span { font-size:9px; }.site-nav img { width:22px; height:22px; }
+ .site-nav ul { grid-column:1 / -1; grid-row:2; justify-content:space-between; gap:12px; width:100%; }.site-nav ul a { font-size:11px; letter-spacing:.05em; }
+ .reserve-nav { grid-column:2; grid-row:1; padding:9px 11px; gap:10px; font-size:10px; }
+ #hero h1 { font-size:20vw; letter-spacing:.02em; margin-top:180px; }
+ #hero .body { bottom:35px; padding-inline:28px; }
+ #hero .body .content { gap:0; align-items:flex-start; }
+ #hero .view-cocktails { max-width:270px; font-size:11px; line-height:1.9; }
+ #hero .view-cocktails a { font-size:11px; }
+ #cocktails .list { gap:56px; padding-top:100px; padding-inline:28px; }
+ #cocktails .list .popular, #cocktails .list .loved { width:100%; }
+ #cocktails .list ul li h3 { font-size:23px; }#cocktails .list ul li p { max-width:245px; font-size:10px; }
+ #cocktails .list ul li { gap:16px; }.menu-price { font-size:18px; }
+ #about .content .sub-content { margin-top:14px; }.top-grid, .bottom-grid { padding-inline:0!important; }
+ #about .content h2 { font-size:42px; }
+ #art > .container > h2 { font-size:21vw; }
+ #art .content { margin-top:120px; gap:24px; }
+ #art .content ul p { font-size:11px; }
+ #art .masked-container > h2 { font-size:30px; }
+ #masked-content h3 { width:auto!important; }
+ #masked-content p { font-size:11px; }
+ #menu .cocktail-tabs { gap:24px; }.cocktail-tabs small { font-size:9px; }#menu .cocktail-tabs button { font-size:20px; }
+ #menu .cocktail img { max-width:80vw; height:48dvh; }
+ #menu .recipe .info #title { max-width:none; }
+ #menu .recipe { gap:26px; }
+ #menu .recipe .details h2 { font-size:29px; }
+ #menu .recipe .details p { font-size:12px; padding-right:0; }
+ #menu .arrows { z-index:2; }.arrows img { width:24px; }
+ #contact .content p { font-size:13px; }
+ #contact .content .brand-footnote { font-size:8px; }
+ .reserve-panel { padding:35px 23px 26px; }.reserve-kicker { font-size:8px; margin-bottom:20px; }
+ .reserve-fields { gap:18px; margin-bottom:20px; }.reserve-fields label { font-size:10px; }.reserve-fields input, .reserve-fields select { font-size:12px; }
+ .night-ticket { padding:22px; }.ticket-stub { margin-inline:-23px; padding-inline:23px; }
+}
