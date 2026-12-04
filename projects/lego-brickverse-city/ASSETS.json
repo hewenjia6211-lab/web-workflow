@@ -1,0 +1,519 @@
+{
+  "verifiedAt": "2026-12-04T03:23:53.902Z",
+  "scope": "public/images/, src/catalog.ts, ASSETS.json",
+  "imageCount": 21,
+  "totalBytes": 7895579,
+  "hero": "71799-hero.jpg",
+  "heroNote": "Official photograph showing 71799 NINJAGO City Markets beside the separate NINJAGO City Gardens set; both sets and a builder are visible. The photograph is not a 71799-only contents image.",
+  "pricePolicy": {
+    "currency": "CNY",
+    "status": "用户提供的演示参考价，未验证中国现价",
+    "references": {
+      "10326": 2499,
+      "71799": 2999,
+      "71837": 2199
+    }
+  },
+  "specifications": [
+    {
+      "id": "71799",
+      "english": "NINJAGO® City Markets",
+      "pieces": 6163,
+      "figures": 21,
+      "dimensions": "高 46 × 宽 51 × 深 25 cm",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "evidence": "Official LEGO product page JSON-LD Product: pieceCount, minfigureCount, dimensions; read in browser",
+      "tabs": [
+        {
+          "label": "分层全景",
+          "title": "让城市，一层层打开",
+          "image": "71799-exploded.jpg"
+        },
+        {
+          "label": "穿城缆车",
+          "title": "穿城缆车",
+          "image": "71799-cable-car.jpg"
+        },
+        {
+          "label": "俱乐部内构",
+          "title": "卡拉 OK 俱乐部",
+          "image": "71799-karaoke.jpg"
+        },
+        {
+          "label": "公寓内构",
+          "title": "Arin 的公寓",
+          "image": "71799-apartment.jpg"
+        }
+      ]
+    },
+    {
+      "id": "71837",
+      "english": "NINJAGO® City Workshops",
+      "pieces": 3244,
+      "figures": 10,
+      "dimensions": "高 41 × 宽 25 × 深 25 cm",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-workshops-71837",
+      "evidence": "Official LEGO product page JSON-LD Product: pieceCount, minfigureCount, dimensions; read in browser",
+      "tabs": [
+        {
+          "label": "整体展示",
+          "title": "幻影忍者城市工坊",
+          "image": "71837-set.jpg"
+        },
+        {
+          "label": "吊臂工坊",
+          "title": "吊臂下的机甲工作间",
+          "image": "71837-crane.jpg"
+        },
+        {
+          "label": "公寓内构",
+          "title": "赞的公寓",
+          "image": "71837-apartment.jpg"
+        },
+        {
+          "label": "模型商店",
+          "title": "模型店里的机甲",
+          "image": "71837-model-shop.jpg"
+        }
+      ]
+    },
+    {
+      "id": "10326",
+      "english": "Natural History Museum",
+      "pieces": 4014,
+      "figures": 7,
+      "dimensions": "高 31 × 宽 39 × 深 25 cm",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "evidence": "Official LEGO product page JSON-LD Product: pieceCount, minfigureCount, dimensions; read in browser",
+      "tabs": [
+        {
+          "label": "掀开屋顶",
+          "title": "把屋顶，轻轻拿起",
+          "image": "10326-lift-roof.jpg"
+        },
+        {
+          "label": "上层展厅",
+          "title": "抬起上层，看见星空",
+          "image": "10326-upper-floor.jpg"
+        },
+        {
+          "label": "首层底板",
+          "title": "回到首层，走进中庭",
+          "image": "10326-ground-floor.jpg"
+        },
+        {
+          "label": "馆长阁楼",
+          "title": "天窗下的馆长办公室",
+          "image": "10326-office.jpg"
+        }
+      ]
+    }
+  ],
+  "worlds": [
+    {
+      "id": "ninjago",
+      "name": "幻影忍者",
+      "image": "71799-hero.jpg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799"
+    },
+    {
+      "id": "icons",
+      "name": "经典街区",
+      "image": "10326-street.jpg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326"
+    },
+    {
+      "id": "space",
+      "name": "太空探索",
+      "image": "10341-space.jpg",
+      "source": "https://www.lego.com/en-us/product/nasa-artemis-space-launch-system-10341"
+    },
+    {
+      "id": "botanicals",
+      "name": "植物花园",
+      "image": "10281-bonsai.jpg",
+      "source": "https://www.lego.com/en-us/product/bonsai-tree-10281"
+    }
+  ],
+  "verification": {
+    "minimumBytesExclusive": 20480,
+    "encoding": "JPEG signatures validated during download; all files decoded and dimensions read with System.Drawing.Image.FromFile",
+    "catalog": "Node imported TypeScript successfully; all referenced filenames exist; 3 sets with 4 tabs each and 4 worlds",
+    "browserDecode": "未执行；由主代理执行",
+    "fullWebsiteBuild": "未执行；由主代理执行"
+  },
+  "assets": [
+    {
+      "filename": "10281-bonsai.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/bltaa32072a5be42722/10281_alt12.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Bonsai Tree official lifestyle photograph",
+      "set": "10281",
+      "bytes": 281797,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/bonsai-tree-10281",
+      "width": 1600,
+      "height": 1200,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "world:botanicals"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-artifacts.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt7bf511385f36ebe7/10326-Mammoth-202312-Exclusive-PDP-Block-Standard-3.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Ancient artifacts",
+      "set": "10326",
+      "bytes": 336697,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:10326:3"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-astronomy.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt4bc9618bdfded237/10326-Mammoth-202312-Exclusive-PDP-Block-Standard-2.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Astronomy exhibits",
+      "set": "10326",
+      "bytes": 285121,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:10326:2"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-office.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt6f1614cf9be12132/10326-Mammoth-202312-Exclusive-PDP-Block-Standard-1.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Curator's office",
+      "set": "10326",
+      "bytes": 202942,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:10326:1"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-set.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt08ba1f2bb5e8f2fb/10326.png?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Complete Natural History Museum set",
+      "set": "10326",
+      "bytes": 284407,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "width": 1600,
+      "height": 953,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "set:10326",
+        "tab:10326:0"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-street.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/bltbc2f2c9f8ffb1573/10326-Mammoth-202312-Exclusive-PDP-Hero-Tall-Small.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Collection of multiple LEGO building models creating a full street scene",
+      "set": "10326",
+      "bytes": 377385,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/natural-history-museum-10326",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "world:icons"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10341-space.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt6034e610539421af/10341_Lifestyle1.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "NASA Artemis Space Launch System official lifestyle photograph",
+      "set": "10341",
+      "bytes": 249709,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/nasa-artemis-space-launch-system-10341",
+      "width": 1600,
+      "height": 1067,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "world:space"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-apartment.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt374fe0744e72a578/71799-202305-PDP-Block-Standard-4.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Hang out with Arin in his apartment",
+      "set": "71799",
+      "bytes": 281165,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71799:3"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-cable-car.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blta23984ee68a24fad/71799-202305-PDP-Block-Standard-1.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Ride the working cable car between levels",
+      "set": "71799",
+      "bytes": 302513,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71799:1"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-hero.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/bltc93d2a4cb24a6792/71799-202305-PDP-Hero-Standard-Small-1.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Official lifestyle photograph: NINJAGO City Markets displayed alongside NINJAGO City Gardens, with a builder. City Gardens is a separate set.",
+      "set": "71799",
+      "bytes": 421079,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "width": 1600,
+      "height": 1600,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "hero",
+        "world:ninjago"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-karaoke.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt979b3d5fb117a8b8/71799-202305-PDP-Block-Standard-2.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Play a little pool at the Karaoke club",
+      "set": "71799",
+      "bytes": 307890,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "width": 1600,
+      "height": 1107,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71799:2"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-set.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt17452f7f0b4a4d08/71799.png?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Complete NINJAGO City Markets set",
+      "set": "71799",
+      "bytes": 439177,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-markets-71799",
+      "width": 1600,
+      "height": 1200,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "set:71799",
+        "tab:71799:0"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71837-apartment.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/bltf646c26b3f475980/71837-Exclusive-202503-PDP-Carousel-2-02.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Check out Zane's apartment",
+      "set": "71837",
+      "bytes": 223745,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-workshops-71837",
+      "width": 1600,
+      "height": 1109,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71837:2"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71837-magic-shop.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt322d5efa77a922b0/71837-Exclusive-202503-PDP-Carousel-2-01.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Explore Dorama's Magic Shop",
+      "set": "71837",
+      "bytes": 259214,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-workshops-71837",
+      "width": 1600,
+      "height": 1109,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71837:1"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71837-model-shop.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt70ff4a567b53687e/71837-Exclusive-202503-PDP-Carousel-2-03.jpg?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Build a mech in the Model Shop",
+      "set": "71837",
+      "bytes": 301674,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-workshops-71837",
+      "width": 1600,
+      "height": 1109,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "tab:71837:3"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71837-set.jpg",
+      "sourceUrl": "https://www.lego.com/cdn/cs/set/assets/blt34caca320d47f97e/71837_Prod_en-gb.png?format=jpg&quality=90&width=1600&fit=bounds",
+      "alt": "Complete NINJAGO City Workshops set",
+      "set": "71837",
+      "bytes": 449259,
+      "mime": "image/jpeg",
+      "source": "https://www.lego.com/en-us/product/ninjago-city-workshops-71837",
+      "width": 1600,
+      "height": 1599,
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "roles": [
+        "set:71837",
+        "tab:71837:0"
+      ],
+      "origin": "LEGO official product-page image; JPEG delivered by the official image CDN",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71799-exploded.jpg",
+      "set": "71799",
+      "alt": "Real exploded modular assembly photograph",
+      "sourceUrl": "https://images.brickset.com/sets/AdditionalImages/71799-1/71799_alt2.jpg",
+      "source": "https://brickset.com/sets/71799-1",
+      "bytes": 472489,
+      "width": 1921,
+      "height": 2047,
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "origin": "LEGO product photography hosted by Brickset",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-ground-floor.jpg",
+      "set": "10326",
+      "alt": "Actual ground floor with the upper storey removed",
+      "sourceUrl": "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt2.jpg",
+      "source": "https://brickset.com/sets/10326-1",
+      "bytes": 546088,
+      "width": 2400,
+      "height": 1456,
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "origin": "LEGO product photography hosted by Brickset",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-upper-floor.jpg",
+      "set": "10326",
+      "alt": "Actual detached upper floor",
+      "sourceUrl": "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt3.jpg",
+      "source": "https://brickset.com/sets/10326-1",
+      "bytes": 389678,
+      "width": 2400,
+      "height": 1124,
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "origin": "LEGO product photography hosted by Brickset",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "10326-lift-roof.jpg",
+      "set": "10326",
+      "alt": "Builder lifting the museum roof",
+      "sourceUrl": "https://images.brickset.com/sets/AdditionalImages/10326-1/10326_alt9.jpg",
+      "source": "https://brickset.com/sets/10326-1",
+      "bytes": 904760,
+      "width": 2400,
+      "height": 2400,
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "origin": "LEGO product photography hosted by Brickset",
+      "copyright": "LEGO Group; no free-use license claimed"
+    },
+    {
+      "filename": "71837-crane.jpg",
+      "set": "71837",
+      "alt": "Working crane and mech workshop detail",
+      "sourceUrl": "https://images.brickset.com/sets/AdditionalImages/71837-1/71837_web_sec03_nobg_en-gb.jpg",
+      "source": "https://brickset.com/sets/71837-1",
+      "bytes": 578790,
+      "width": 1920,
+      "height": 1920,
+      "mime": "image/jpeg",
+      "format": "JPEG",
+      "decode": "System.Drawing.Image.FromFile passed",
+      "origin": "LEGO product photography hosted by Brickset",
+      "copyright": "LEGO Group; no free-use license claimed"
+    }
+  ],
+  "layerStatus": {
+    "10326": "真实屋顶移除、独立上层与首层摄影",
+    "71799": "真实分层全景与机构、内景导览",
+    "71837": "机构与房间导览；独立逐层拆解影像尚缺"
+  }
+}

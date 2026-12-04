@@ -1,0 +1,34 @@
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { Hammer, Moon, Sun, Undo2, Trash2, Save, Sparkles, Plus, RotateCcw, Move, ZoomIn } from 'lucide-react'
+import { CITY_KEY, COLORS, MODULES, moduleInfo, type ModuleKind, type Placement } from './cityTypes'
+import { playBrickPop, playFanfare } from './utils/brickSound'
+const CityScene=lazy(()=>import('./CityScene'))
+const STARTER:Placement[]=[
+ {id:'start-1',kind:'tea',x:-3,z:-3,y:.13,color:'#d64435',placedAt:-10000},
+ {id:'start-2',kind:'tree',x:-3,z:1,y:.13,color:'#eaa7bb',placedAt:-10000},
+ {id:'start-3',kind:'bridge',x:1,z:1,y:.13,color:'#73b9df',placedAt:-10000},
+ {id:'start-4',kind:'cafe',x:3,z:-1,y:.13,color:'#f0a366',placedAt:-10000},
+ {id:'start-5',kind:'pagoda',x:1,z:-3,y:.13,color:'#dcb53a',placedAt:-10000},
+]
+function initialCity(){const value=localStorage.getItem(CITY_KEY);if(!value)return STARTER;try{const data=JSON.parse(value);if(!Array.isArray(data)||!data.every(i=>MODULES.some(m=>m.id===i.kind)&&[i.x,i.z,i.y].every(Number.isFinite)&&typeof i.color==='string'))return STARTER;return data.map(i=>({...i,placedAt:-10000}))}catch{return STARTER}}
+export default function CityBuilder({night,onNight,onCount,request,notify}:{night:boolean;onNight:()=>void;onCount:(count:number,pieces:number)=>void;request:{kind:ModuleKind;nonce:number}|null;notify:(message:string)=>void}){
+ const [items,setItems]=useState<Placement[]>(initialCity),[selected,setSelected]=useState<ModuleKind>('tea'),[color,setColor]=useState(COLORS[0]),[auto,setAuto]=useState(false),[progress,setProgress]=useState(0)
+ const history=useRef<Placement[][]>([]),timers=useRef<ReturnType<typeof setTimeout>[]>([]),latest=useRef(items),lastRequest=useRef(0)
+ latest.current=items
+ const pieces=items.reduce((n,i)=>n+moduleInfo(i.kind).pieces,0)
+ useEffect(()=>onCount(items.length,pieces),[items.length,pieces,onCount])
+ useEffect(()=>()=>timers.current.forEach(clearTimeout),[])
+ useEffect(()=>{if(request&&request.nonce!==lastRequest.current){lastRequest.current=request.nonce;setSelected(request.kind);notify(`已选中${moduleInfo(request.kind).name}，点击底板放入城市`)}},[request,notify])
+ function commit(next:Placement[]){history.current.push(latest.current);latest.current=next;setItems(next)}
+ function place(x:number,z:number){if(auto)return;const y=latest.current.filter(i=>i.x===x&&i.z===z).reduce((a,b)=>Math.max(a,b.y+moduleInfo(b.kind).height),.13);commit([...latest.current,{id:crypto.randomUUID(),kind:selected,x,z,y,color:selected==='brick'?color:moduleInfo(selected).color,placedAt:performance.now()}])}
+ function addAtFree(){for(let z=-5;z<=5;z+=2)for(let x=-5;x<=5;x+=2)if(!latest.current.some(i=>i.x===x&&i.z===z)){place(x,z);return}place(1,1)}
+ function autoBuild(){history.current.push(latest.current);setAuto(true);setProgress(0);setItems([]);latest.current=[];const layout:[ModuleKind,number,number][]=[['tea',-3,-3],['bridge',-1,1],['cafe',1,-3],['tree',-5,-1],['museum',3,-3],['pagoda',-3,3],['workshop',3,3],['tree',-1,-3],['bridge',1,1],['tree',5,1],['tea',-5,3],['cafe',3,-1],['tree',1,5],['brick',-5,-5],['brick',-3,-5],['tree',5,-5],['pagoda',-1,-5],['tree',-5,5],['museum',3,-5],['bridge',-3,1],['tree',5,5],['brick',-1,5],['cafe',-5,-3],['tree',3,5]];layout.forEach(([kind,x,z],i)=>timers.current.push(setTimeout(()=>{setItems(previous=>{const next=[...previous,{id:crypto.randomUUID(),kind,x,z,y:.13,color:kind==='brick'?COLORS[i%4]:moduleInfo(kind).color,placedAt:performance.now()}];latest.current=next;return next});setProgress(Math.round((i+1)/layout.length*100))},i*145)));timers.current.push(setTimeout(()=>{setAuto(false);playFanfare();notify('童话城拼搭完成！继续添加你的想象。')},4000))}
+ function undo(){const previous=history.current.pop();if(previous){setItems(previous.map(i=>({...i,placedAt:-10000})));playBrickPop()}}
+ function save(){try{localStorage.setItem(CITY_KEY,JSON.stringify(items));notify('城市已保存在此浏览器，刷新后仍可继续拼搭。')}catch{notify('浏览器未允许保存，请保留当前页面。')}}
+ return <section className="builder section-wrap" id="playground"><div className="section-intro"><div><span className="mini-label"><span className="label-square"/>想象力，无需说明书</span><h2>这座城，你说了算<span>。</span></h2></div><p>先选一块，再点底板。<br/>把小小灵感，拼成大大世界。</p></div>
+  <div className="builder-shell"><div className="builder-toolbar"><div className="live-title"><Hammer size={19}/><b>我的童话拼搭台</b><span>12 × 12 STUDS</span></div><div className="toolbar-actions"><button className="auto-button" disabled={auto} onClick={autoBuild}><Sparkles size={16}/>{auto?'造城中…':'一键定格造城'}<small>4s</small></button><button onClick={onNight} aria-label={night?'切换晴日':'切换夜景'}>{night?<Sun size={18}/>:<Moon size={18}/>}<span>{night?'晴日':'夜景'}</span></button><button disabled={auto||history.current.length===0} onClick={undo} aria-label="撤销上一块"><Undo2 size={18}/></button><button disabled={auto||items.length===0} onClick={()=>{commit([]);playBrickPop();notify('底板已清空，可用撤销恢复。')}} aria-label="清空重建"><Trash2 size={18}/></button><button disabled={auto} className="save-button" onClick={save}><Save size={17}/><span>保存城市</span></button></div></div>
+   <div className={`scene-frame ${night?'night':''}`}><Suspense fallback={<div className="scene-loading"><span className="loading-brick"/>正在打开童话世界…</div>}><CityScene items={items} night={night} selected={selected} color={selected==='brick'?color:moduleInfo(selected).color} onPlace={place}/></Suspense><div className="scene-badge"><span className={night?'moon-dot':'sun-dot'}/>{night?'灯火童话 / NIGHT':'晴日漫游 / DAYLIGHT'}</div><div className="scene-instructions"><span><RotateCcw size={13}/>拖动旋转</span><span><ZoomIn size={13}/>滚轮缩放</span><span><Move size={13}/>右键平移</span></div><div className="city-stats"><div><b>{String(items.length).padStart(2,'0')}</b><span>个想象模块</span></div><div><b>{pieces.toLocaleString()}</b><span>颗设计积木*</span></div></div>{auto&&<div className="auto-progress" role="progressbar" aria-label="自动造城进度" aria-valuenow={progress}><span style={{width:`${progress}%`}}/></div>}</div>
+   <div className="palette-heading"><span>选择你的下一块灵感</span><small>原创微缩模块 · 非官方套装复原</small><button onClick={addAtFree} disabled={auto}><Plus size={15}/>放入空位</button></div><div className="module-palette">{MODULES.map((m,i)=><button key={m.id} className={`module-option ${selected===m.id?'selected':''}`} onClick={()=>setSelected(m.id)} aria-pressed={selected===m.id}><span className={`mini-brick brick-icon-${m.id}`} style={{'--brick-color':m.color} as React.CSSProperties}><i/><i/><i/><i/></span><b>{m.name}</b><small>{m.en}</small><span className="module-number">{String(i+1).padStart(2,'0')}</span></button>)}</div><div className="palette-footer"><div className="brick-colors"><span>自由砖配色</span>{COLORS.map((c,i)=><button key={c} style={{background:c}} className={color===c?'chosen':''} aria-label={['红色积木','黄色积木','蓝色积木','绿色积木'][i]} aria-pressed={color===c} onClick={()=>{setColor(c);setSelected('brick')}}/>)}</div><span>*颗粒数为微缩设计估算，不对应官方套装零件数。支持叠放。</span></div>
+  </div>
+ </section>
+}

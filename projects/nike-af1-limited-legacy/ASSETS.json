@@ -1,0 +1,212 @@
+{
+  "usage": "Non-official concept archive. Copyright remains with the respective owners; no free-use copyright claim.",
+  "assets": [
+    {
+      "filename": "white.webp",
+      "sku": "CW2288-111",
+      "subject": "Nike Air Force 1 '07 Triple White (low)",
+      "source_page": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-111",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/b7d9211c-26e7-431a-ac24-b0540fb3c00f/AIR+FORCE+1+%2707.png",
+      "bytes": 276846,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 2250,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "black.webp",
+      "sku": "CW2288-001",
+      "subject": "Nike Air Force 1 '07 Triple Black (low)",
+      "source_page": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-001",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/fc4622c4-2769-4665-aa6e-42c974a7705e/AIR+FORCE+1+%2707.png",
+      "bytes": 263818,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 2250,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "orange.webp",
+      "sku": "CU8067-800",
+      "subject": "Nike Air Force 1 Skeleton Orange (2020)",
+      "source_page": "https://www.nike.com/launch/t/air-force-1-skeleton-orange",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/15fdff82-d711-4b0f-9be8-b918a8c107a7/air-force-1-skeleton-orange-release-date.jpg",
+      "bytes": 258244,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 1800,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "blue.webp",
+      "sku": "CI1173-400",
+      "subject": "Nike Air Force 1 Low Off-White MCA University Blue (2019)",
+      "source": "StockX public product CDN",
+      "source_page": "https://stockx.com/nike-air-force-1-low-off-white-university-blue",
+      "url": "https://images.stockx.com/images/Nike-Air-Force-1-Low-Off-White-MCA-University-Blue-Product.jpg?fit=fill&bg=FFFFFF&w=1000&h=750&fm=webp&q=95&dpr=2&trim=color",
+      "verification": "SKU checked against StockX product listing; CDN high density rendition, source native resolution not independently established",
+      "bytes": 246744,
+      "format": "webp",
+      "width": 1600,
+      "height": 1500,
+      "has_alpha": false,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "side.webp",
+      "sku": "CW2288-111",
+      "subject": "Nike Air Force 1 '07 Triple White lateral profile for hotspots",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/3cc96f43-47b6-43cb-951d-d8f73bb2f912/AIR+FORCE+1+%2707.png",
+      "source_page": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-111",
+      "bytes": 274566,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 2250,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "sole.webp",
+      "sku": "CW2288-111",
+      "subject": "Nike Air Force 1 '07 Triple White rubber outsole",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/00375837-849f-4f17-ba24-d201d27be49b/AIR+FORCE+1+%2707.png",
+      "source_page": "https://www.nike.com/t/air-force-1-07-mens-shoes-jBrhbr/CW2288-111",
+      "bytes": 247222,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 2250,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "mid.webp",
+      "sku": "CW2289-111",
+      "subject": "Nike Air Force 1 Mid '07 Triple White",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/04421d64-7214-4718-ba73-93e6d1447bac/AIR+FORCE+1+MID+%2707.png",
+      "source_page": "https://www.nike.com/ca/t/nike-air-force-1-mid-07-mens-shoe-v5CzBCKb/CW2289-111",
+      "bytes": 187526,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 2250,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "travis.webp",
+      "sku": "AQ4211-100",
+      "subject": "Nike Air Force 1 Travis Scott AF100 White (2017)",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/lczii3xx4phfrsdla8bj/nike-air-force-1-travis-scott-release-date.jpg",
+      "source_page": "https://www.nike.com/launch/t/air-force-1-travis-scott/",
+      "bytes": 264010,
+      "format": "webp",
+      "source": "Nike official public CDN",
+      "verification": "Official Nike page SKU and product photography visually verified",
+      "width": 1800,
+      "height": 1800,
+      "has_alpha": true,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "dragon.webp",
+      "sku": "FZ5052-131",
+      "subject": "Nike Air Force 1 Low '07 Year of the Dragon (2024), Sail/Vapor Green",
+      "url": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-Year-of-the-Dragon-2024-Product.jpg?fit=fill&bg=FFFFFF&w=1000&h=750&fm=webp&q=95&dpr=2&trim=color",
+      "source_page": "https://stockx.com/nike-air-force-1-low-07-year-of-the-dragon-2024",
+      "bytes": 170976,
+      "format": "webp",
+      "source": "StockX public product CDN",
+      "verification": "SKU checked against StockX product listing; CDN high density rendition, source native resolution not independently established",
+      "width": 1600,
+      "height": 1500,
+      "has_alpha": false,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "anniversary.webp",
+      "sku": "DQ7658-100",
+      "subject": "Nike Air Force 1 Low '07 LV8 40th Anniversary White Black (2022)",
+      "url": "https://images.stockx.com/images/Nike-Air-Force-1-Low-07-LV8-40th-Anniversary-White-Black-Product.jpg?fit=fill&bg=FFFFFF&w=1000&h=750&fm=webp&q=95&dpr=2&trim=color",
+      "source_page": "https://stockx.com/nike-air-force-1-low-07-lv8-40th-anniversary-white-black",
+      "bytes": 150600,
+      "format": "webp",
+      "source": "StockX public product CDN",
+      "verification": "SKU checked against StockX product listing; CDN high density rendition, source native resolution not independently established",
+      "width": 1600,
+      "height": 1500,
+      "has_alpha": false,
+      "visual_subject_verified": true
+    },
+    {
+      "filename": "court.jpg",
+      "subject": "Basketball in flight below indoor basketball hoop; genuine sports photography",
+      "url": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=2000&q=90&fm=jpg",
+      "source_page": "https://unsplash.com/s/photos/basketball-court",
+      "bytes": 314627,
+      "format": "jpg",
+      "source": "Unsplash public photography CDN",
+      "verification": "Visually verified real basketball, hoop and indoor venue",
+      "width": 2000,
+      "height": 1304,
+      "has_alpha": false,
+      "visual_subject_verified": true,
+      "attribution": "Jeremy Bishop / Unsplash (credited by Washingtonian; individual Unsplash work page not yet verified)",
+      "attribution_source": "https://washingtonian.com/2025/03/19/where-to-watch-march-madness-2025-around-dc/"
+    },
+    {
+      "filename": "high.webp",
+      "subject": "Nike Air Force 1 High, official High silhouette category photography",
+      "source": "Nike official public CDN",
+      "source_page": "https://www.nike.com/air-force-1",
+      "url": "https://static.nike.com/a/images/w_1800,f_webp,q_95/yvwrpkzpwbzs4vxtiwqi/air-force-1.jpg",
+      "verification": "Official page explicitly labels this asset Air Force 1 High; exact SKU not asserted",
+      "bytes": 104018,
+      "format": "webp",
+      "width": 1800,
+      "height": 2083,
+      "has_alpha": false,
+      "visual_subject_verified": true
+    }
+  ],
+  "pending_verification": [
+    {
+      "filename": "high.webp",
+      "item": "Exact SKU not supplied by official Air Force 1 High category asset; silhouette and image verified"
+    },
+    {
+      "filenames": [
+        "blue.webp",
+        "dragon.webp",
+        "anniversary.webp"
+      ],
+      "item": "Delivered image files are 1600x1500; original capture resolution / CDN source-native resolution not independently verified"
+    },
+    {
+      "filename": "court.jpg",
+      "item": "Individual Unsplash photograph page and primary photographer attribution remain unverified; secondary credit recorded"
+    }
+  ],
+  "validation": {
+    "count": 12,
+    "product_photos": 11,
+    "basketball_photos": 1,
+    "all_bytes_over_20480": true,
+    "all_widths_at_least_1600": true,
+    "encoding_matches_extension": true,
+    "visual_subjects_checked": true
+  }
+}
